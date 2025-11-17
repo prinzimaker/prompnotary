@@ -1,0 +1,42 @@
+# Dependencies
+/vendor/
+node_modules/
+
+# Configuration
+.env
+config/config.php
+config/database.php
+
+# Database
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+uploads/*
+!uploads/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+composer.phar
+
+# Keys and secrets
+*.key
+*.pem
+wallet.json
+secrets/
